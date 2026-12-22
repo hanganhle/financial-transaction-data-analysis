@@ -62,6 +62,38 @@ large-scale data processing and performance optimization.
 | Data Retention Rate | 100% |
 | Invalid Engineered Features | 0 |
 
+## Performance Visualizations
+
+### 1. Partition Performance Analysis
+
+Comparison of processing times across different
+partition configurations at 25% data scale.
+
+![Partition Performance](visualizations/partition.png)
+
+### 2. Cache Performance Analysis
+
+Evaluation of caching overhead and its impact
+on overall processing efficiency.
+
+![Cache Performance](visualizations/cache.png)
+
+### 3. Scalability Analysis
+
+Processing performance across three dataset sizes,
+ranging from 1.27 million to 5.08 million transactions.
+
+![Scalability Analysis](visualizations/scaling.png)
+
+## Project Resources
+
+| Resource | Description |
+|---|---|
+| [Analysis Notebook](analysis.ipynb) | Data exploration and analysis |
+| [PySpark Pipeline](benchmark_job.py) | Data processing and benchmarking |
+| [Benchmark Results](results/benchmark.csv) | Performance metrics |
+| [Project Report](reports/benchmark-report.pdf) | Full academic report |
+| [Execution Guide](RUN.md) | Instructions to reproduce the project |
 ## Key Findings
 
 - Processing time did not increase proportionally with
